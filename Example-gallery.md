@@ -1,18 +1,17 @@
-
 ![alt text](images/ArnBrowser_1.png "Arn Browser")
 
-** Special object viewing and edit
+## Special object viewing and edit
 ![alt text](images/ArnBrowser_pic_1.png "Arn Browser Picture")
 ![alt text](images/ArnBrowser_date_1.png "Arn Browser Date")
 ![alt text](images/ArnBrowser_set_1.png "Arn Browser Set")
 ![alt text](images/ArnBrowser_set_2.png "Arn Browser Set")
 
-** XHtml document
+## XHtml document
 ![alt text](images/ArnBrowser_doc_1.png "Arn Browser Doc")
 
-** Java Script Editing and running log
+## Java Script Editing and running log
 ![alt text](images/ArnBrowser_js_1.png "Arn Browser JavaScript")
 ![alt text](images/ArnBrowser_js_2.png "Arn Browser JavaScript")
 
-** Diagnostic of Arn Chat Demo
+## Diagnostic of Arn Chat Demo
 ![alt text](images/Arn_chat_diag_1.png "Arn Chat Diagnostic")
