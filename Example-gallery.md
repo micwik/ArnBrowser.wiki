@@ -3,6 +3,7 @@
 ## Special object viewing and edit
 ![alt text](images/ArnBrowser_pic_1.png "Arn Browser Picture")
 ![alt text](images/ArnBrowser_date_1.png "Arn Browser Date")
+---
 ![alt text](images/ArnBrowser_set_1.png "Arn Browser Set")
 ![alt text](images/ArnBrowser_set_2.png "Arn Browser Set")
 
