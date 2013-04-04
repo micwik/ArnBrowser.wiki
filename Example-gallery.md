@@ -12,6 +12,7 @@
 
 ## Java Script Editing and running log
 ![alt text](images/ArnBrowser_js_1.png "Arn Browser JavaScript")
+
 ![alt text](images/ArnBrowser_js_2.png "Arn Browser JavaScript")
 
 ## Diagnostic of Arn Chat Demo
