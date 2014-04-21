@@ -1,4 +1,6 @@
-![alt text](images/ArnBrowser_1.png "Arn Browser")
+![alt text](images/ArnBrowser_discover_2.png "Arn Browser Discover")
+
+![alt text](images/ArnBrowser_2.png "Arn Browser")
 
 ## Special object viewing and edit
 ![alt text](images/ArnBrowser_pic_1.png "Arn Browser Picture")
