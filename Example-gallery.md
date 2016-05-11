@@ -8,6 +8,9 @@
 ---
 ![alt text](images/ArnBrowser_set_1.png "Arn Browser Set") &nbsp; &nbsp; &nbsp; 
 ![alt text](images/ArnBrowser_set_2.png "Arn Browser Set")
+---
+![alt text](images/ArnBrowser_bitset_1.png "Arn Browser BitSet") &nbsp; &nbsp; &nbsp; 
+![alt text](images/ArnBrowser_bitset_2.png "Arn Browser BitSet")
 
 ## XHtml document
 ![alt text](images/ArnBrowser_doc_1.png "Arn Browser Doc")
