@@ -15,7 +15,7 @@
 ## Run QML application stored in Arn
 ![alt text](images/ArnBrowser_qmlrun_1.png "Arn Browser QmlRun")
 
-## LocalSys Arn Metrics and control of connected clients
+## LocalSys Arn Metrics and control of sessions
 ![alt text](images/ArnBrowser_localsys_1.png "Arn Browser LocalSys")
 
 ## XHtml document
