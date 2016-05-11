@@ -12,6 +12,12 @@
 ![alt text](images/ArnBrowser_bitset_1.png "Arn Browser BitSet") &nbsp; &nbsp; &nbsp; 
 ![alt text](images/ArnBrowser_bitset_2.png "Arn Browser BitSet")
 
+## Run QML application stored in Arn
+![alt text](images/ArnBrowser_qmlrun_1.png "Arn Browser QmlRun")
+
+## LocalSys Arn Metrics and control of connected clients
+![alt text](images/ArnBrowser_localsys_1.png "Arn Browser LocalSys")
+
 ## XHtml document
 ![alt text](images/ArnBrowser_doc_1.png "Arn Browser Doc")
 
